@@ -38,5 +38,6 @@ Skills Network
 
 ## <h3 align="center"> © IBM Corporation 2023. All rights reserved. <h3/>
 
-### Credential & Badge
-- **Badge:** [Continuous Integration and Continuous Delivery — Credly](https://www.credly.com/badges/7b9dd0b7-02f1-47dc-b580-39ee28568111/public_url)
+## Certification
+
+[![IBM CI/CD](https://img.shields.io/badge/IBM-CI%2FCD-006699?style=for-the-badge)](https://www.credly.com/badges/7b9dd0b7-02f1-47dc-b580-39ee28568111/public_url)
