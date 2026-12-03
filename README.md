@@ -38,7 +38,5 @@ Skills Network
 
 ## <h3 align="center"> © IBM Corporation 2023. All rights reserved. <h3/>
 
-### Verified Badge
-<a href="https://www.credly.com/badges/7b9dd0b7-02f1-47dc-b580-39ee28568111/public_url" target="_blank">
-  <img src="https://www.credly.com/badges/7b9dd0b7-02f1-47dc-b580-39ee28568111/public_url" alt="Continuous Integration and Continuous Delivery Badge" width="140" />
-</a>
+[![Credly Badge](assets/badge.png)](https://www.credly.com/badges/7b9dd0b7-02f1-47dc-b580-39ee28568111/public_url)
+```[cite: 36]
